@@ -1,0 +1,850 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Didcot Taxi Service | 24/7 Local & Airport Transport | ALLO Taxis</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #1a3a52, #2d5f7a);
+            padding: 15px 20px;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+        }
+
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo {
+            color: #ffa500;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .header-contacts {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .header-phone, .header-email {
+            background: #ffa500;
+            color: #1a3a52;
+            padding: 10px 20px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 14px;
+            transition: all 0.3s;
+        }
+
+        .header-phone:hover, .header-email:hover {
+            background: #ff8c00;
+            transform: translateY(-2px);
+        }
+
+        .hero {
+            background: linear-gradient(135deg, rgba(26,58,82,0.9), rgba(45,95,122,0.9)), url('data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800"%3E%3Crect fill="%232d5f7a" width="1200" height="800"/%3E%3C/svg%3E');
+            background-size: cover;
+            padding: 150px 20px 80px;
+            text-align: center;
+            color: white;
+            margin-top: 60px;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 20px;
+        }
+
+        .hero-highlight {
+            color: #ffa500;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 30px;
+            max-width: 900px;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.8;
+        }
+
+        .hero-features {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            margin-top: 40px;
+            font-size: 14px;
+        }
+
+        .hero-features span {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .btn-group {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .btn-primary {
+            background: #ff6b35;
+            color: white;
+            padding: 15px 35px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            display: inline-block;
+            transition: all 0.3s;
+            font-size: 16px;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(255,107,53,0.4);
+            background: #ff5722;
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: white;
+            padding: 15px 35px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            display: inline-block;
+            transition: all 0.3s;
+            border: 2px solid #4ecdc4;
+        }
+
+        .btn-secondary:hover {
+            background: #4ecdc4;
+            color: #1a3a52;
+        }
+
+        .whatsapp-btn {
+            background: #25D366;
+            color: white;
+            padding: 15px 35px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            display: inline-block;
+            transition: all 0.3s;
+        }
+
+        .whatsapp-btn:hover {
+            background: #128C7E;
+            transform: translateY(-3px);
+        }
+
+        .section {
+            padding: 80px 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 36px;
+            margin-bottom: 15px;
+            color: #1a3a52;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            font-size: 18px;
+            color: #666;
+            margin-bottom: 50px;
+        }
+
+        .trust-section {
+            background: #f8f9fa;
+            padding: 80px 20px;
+        }
+
+        .trust-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .trust-card {
+            background: white;
+            padding: 35px 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            border-top: 4px solid #4ecdc4;
+        }
+
+        .trust-card.featured {
+            background: linear-gradient(135deg, #ffe66d, #ffd93d);
+            border-top: 4px solid #ff6b35;
+        }
+
+        .trust-icon {
+            font-size: 50px;
+            margin-bottom: 20px;
+        }
+
+        .trust-card h3 {
+            font-size: 20px;
+            margin-bottom: 15px;
+            color: #1a3a52;
+        }
+
+        .trust-card p {
+            color: #666;
+            line-height: 1.7;
+            font-size: 14px;
+        }
+
+        .services-section {
+            padding: 80px 20px;
+            background: white;
+        }
+
+        .services-intro {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+            margin-bottom: 60px;
+        }
+
+        .services-intro img {
+            width: 100%;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .reasons-section {
+            padding: 80px 20px;
+            background: #f8f9fa;
+        }
+
+        .reasons-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .reason-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            border-left: 4px solid #4ecdc4;
+        }
+
+        .reason-card h3 {
+            font-size: 18px;
+            margin-bottom: 10px;
+            color: #1a3a52;
+        }
+
+        .reason-card p {
+            color: #666;
+            line-height: 1.7;
+            font-size: 14px;
+        }
+
+        .how-section {
+            background: white;
+            padding: 80px 20px;
+        }
+
+        .steps-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-top: 50px;
+        }
+
+        .step {
+            text-align: center;
+        }
+
+        .step-icon {
+            font-size: 50px;
+            margin-bottom: 20px;
+        }
+
+        .step h4 {
+            font-size: 20px;
+            margin-bottom: 10px;
+            color: #1a3a52;
+        }
+
+        .step p {
+            color: #666;
+            line-height: 1.7;
+        }
+
+        .testimonials-section {
+            padding: 80px 20px;
+            background: #f8f9fa;
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .testimonial {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            border-left: 4px solid #4ecdc4;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .testimonial-header {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+
+        .testimonial-avatar {
+            width: 50px;
+            height: 50px;
+            background: #4ecdc4;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            color: white;
+        }
+
+        .testimonial-info h5 {
+            margin-bottom: 5px;
+            color: #1a3a52;
+        }
+
+        .rating {
+            color: #ffd700;
+        }
+
+        .testimonial p {
+            color: #666;
+            line-height: 1.7;
+            font-style: italic;
+        }
+
+        .faq-section {
+            background: white;
+            padding: 80px 20px;
+        }
+
+        .faq-item {
+            background: #f8f9fa;
+            padding: 25px;
+            margin-bottom: 15px;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: all 0.3s;
+            border-left: 4px solid #4ecdc4;
+        }
+
+        .faq-item:hover {
+            box-shadow: 0 5px 15px rgba(78,205,196,0.2);
+        }
+
+        .faq-question {
+            font-weight: bold;
+            color: #1a3a52;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .faq-answer {
+            display: none;
+            margin-top: 15px;
+            color: #666;
+            line-height: 1.7;
+        }
+
+        .faq-item.active .faq-answer {
+            display: block;
+        }
+
+        .booking-section {
+            background: #1a1a1a;
+            color: white;
+            padding: 80px 20px;
+        }
+
+        .booking-form {
+            max-width: 600px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            color: #1a3a52;
+            font-weight: bold;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            font-size: 14px;
+            transition: all 0.3s;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            border-color: #4ecdc4;
+            outline: none;
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        .submit-btn {
+            width: 100%;
+            background: #4ecdc4;
+            color: #1a3a52;
+            padding: 15px;
+            border: none;
+            border-radius: 30px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(78,205,196,0.4);
+        }
+
+        .cta-section {
+            background: linear-gradient(135deg, #1a3a52, #2d5f7a);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .cta-section h2 {
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+
+        .footer {
+            background: #1a1a1a;
+            color: white;
+            padding: 60px 20px 30px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer h3 {
+            color: #4ecdc4;
+            margin-bottom: 20px;
+        }
+
+        .footer p, .footer a {
+            color: #ccc;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        .footer a:hover {
+            color: #4ecdc4;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(78,205,196,0.3);
+            color: #999;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .social-links a {
+            width: 40px;
+            height: 40px;
+            background: #4ecdc4;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #1a3a52;
+            font-size: 20px;
+            transition: all 0.3s;
+        }
+
+        .social-links a:hover {
+            transform: scale(1.1);
+            background: #3dbdb4;
+        }
+
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: #25D366;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30px;
+            box-shadow: 0 5px 20px rgba(37,211,102,0.5);
+            cursor: pointer;
+            transition: all 0.3s;
+            z-index: 999;
+            text-decoration: none;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 32px;
+            }
+            .section-title {
+                font-size: 28px;
+            }
+            .header-content {
+                flex-direction: column;
+            }
+            .services-intro {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="header-content">
+            <div class="logo">🚖 ALLO TAXIS DIDCOT</div>
+            <div class="header-contacts">
+                <a href="tel:+441235603055" class="header-phone">📞 01235 603055</a>
+                <a href="mailto:bookings@allotaxididcot.com" class="header-email">✉️ Send Email</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <h1>TRUSTED <span class="hero-highlight">DIDCOT TAXI</span> SERVICES</h1>
+        <p>
+            Discover reliable transport with ALLO Taxis Service Didcot Ltd. We provide professional 
+            <a href="https://allotaxididcot.com/" title="Taxi Service Didcot" style="color:#ffa500; font-weight:bold; text-decoration:underline;">
+                Taxi Service Didcot
+            </a> 
+            across Didcot and surrounding areas, offering local journeys, business travel, long-distance trips, and affordable airport transfers – accessible anytime, day or night. Learn more about our services at 
+            <a href="https://taxiservicedidcot2.bitbucket.io" style="color:#ffa500; font-weight:bold; text-decoration:underline;" target="_blank">
+                our platform
+            </a>.
+        </p>
+        
+        <div class="btn-group">
+            <a href="tel:+441235603055" class="btn-primary">📞 Call Now</a>
+            <a href="#booking" class="btn-secondary">Book Online</a>
+            <a href="https://wa.me/441235603055" class="whatsapp-btn">💬 WhatsApp Now</a>
+        </div>
+
+        <div class="hero-features">
+            <span>✅ Certified Operators</span>
+            <span>🚕 Round-the-Clock</span>
+            <span>💰 Transparent Pricing</span>
+            <span>⭐ Top Ratings</span>
+        </div>
+        
+        <p style="margin-top: 20px; font-size: 16px;">WhatsApp bookings accepted anytime – we're always available</p>
+    </section>
+
+    <section class="trust-section">
+        <div class="container">
+            <h2 class="section-title">Licensed, Trusted & Fully Insured</h2>
+            
+            <div class="trust-grid">
+                <div class="trust-card">
+                    <div class="trust-icon">📋</div>
+                    <h3>Certified Professional Drivers</h3>
+                    <p>All our drivers are licensed by local authorities and comply with UK transport regulations, ensuring your journey is safe and secure every time you travel with us.</p>
+                </div>
+                
+                <div class="trust-card">
+                    <div class="trust-icon">🚗</div>
+                    <h3>Fully Insured Vehicle Fleet</h3>
+                    <p>Our complete fleet is insured for passenger transport and airport services. Safety is non-negotiable, and we maintain the highest insurance standards across all vehicles.</p>
+                </div>
+                
+                <div class="trust-card">
+                    <div class="trust-icon">📍</div>
+                    <h3>24/7 Local Coverage</h3>
+                    <p>We operate around the clock in Didcot and nearby towns, ready for early morning airport runs and late-night pickups whenever you need us most.</p>
+                </div>
+                
+                <div class="trust-card">
+                    <div class="trust-icon">⭐</div>
+                    <h3>Highly Rated Service</h3>
+                    <p>Passengers choose us for punctuality, clean vehicles, and friendly drivers on both local trips and airport transfers. Your satisfaction drives everything we do.</p>
+                </div>
+                
+                <div class="trust-card featured">
+                    <div class="trust-icon">🏆</div>
+                    <h3>Years of Local Expertise</h3>
+                    <p>As your local Didcot transport specialist, we focus on punctuality, vehicle cleanliness, and professional service. From quick trips to Harwell Campus shuttles or reliable airport connections, we're here for you.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="reasons-section">
+        <div class="container">
+            <h2 class="section-title">Why Passengers Choose ALLO Taxis Didcot</h2>
+            
+            <div class="reasons-grid">
+                <div class="reason-card">
+                    <h3>✅ Fully Licensed & Insured</h3>
+                    <p>Every driver holds proper licensing and all vehicles carry comprehensive insurance, guaranteeing compliant and secure trips.</p>
+                </div>
+                
+                <div class="reason-card">
+                    <h3>📍 Genuine Local Service</h3>
+                    <p>We're a true local operator based in Didcot, not a faceless call center or national booking app.</p>
+                </div>
+                
+                <div class="reason-card">
+                    <h3>💰 Upfront Airport Rates</h3>
+                    <p>Airport fares are quoted before you book with no surprise charges, surge pricing, or hidden fees.</p>
+                </div>
+                
+                <div class="reason-card">
+                    <h3>🕐 Always Available</h3>
+                    <p>Reserve your ride any time – mornings, evenings, weekends, and public holidays included.</p>
+                </div>
+                
+                <div class="reason-card">
+                    <h3>🚗 Well-Maintained Vehicles</h3>
+                    <p>Travel in comfort with our clean, serviced cars suitable for quick local runs and extended journeys alike.</p>
+                </div>
+                
+                <div class="reason-card">
+                    <h3>⏰ On-Time Pickups</h3>
+                    <p>We prioritize punctual arrivals, particularly for train stations and airport departures where timing matters most.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="services-section">
+        <div class="container">
+            <h2 class="section-title">Passenger Safety & Support</h2>
+            <p class="section-subtitle">Your security comes first</p>
+            
+            <div class="services-intro">
+                <div>
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 600'%3E%3Crect fill='%232d5f7a' width='800' height='600'/%3E%3Ctext x='400' y='280' font-size='60' fill='%234ecdc4' text-anchor='middle'%3E🔒 Secure Travel%3C/text%3E%3Ctext x='400' y='340' font-size='30' fill='%23ffffff' text-anchor='middle'%3EGPS Monitoring Active%3C/text%3E%3C/svg%3E" alt="Safe and Secure Transport">
+                </div>
+                <div>
+                    <p style="margin-bottom: 20px;">At ALLO Taxis, passenger safety is our number one commitment. Every vehicle in our fleet features GPS tracking, allowing us to monitor your journey and provide an extra layer of security for your peace of mind.</p>
+                    
+                    <p style="margin-bottom: 20px;">Should you feel uneasy or encounter any concerns during your trip, our support team is just a call away. We're equally ready to help with booking questions or service inquiries you might have.</p>
+                    
+                    <p style="margin-bottom: 20px;">ALLO Taxis is dedicated to outstanding customer service, delivering quality transport at competitive rates. Our diverse fleet ranges from compact cars to larger vehicles, all licensed and maintained to premium standards.</p>
+                    
+                    <p>Travel confidently knowing there are no hidden charges – you pay exactly what's quoted when you book. We aim to provide smooth, budget-friendly transfers and the finest travel experience for every passenger.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="how-section">
+        <div class="container">
+            <h2 class="section-title">Simple Booking Process</h2>
+            <p class="section-subtitle">Book your affordable Didcot taxi with our easy online system</p>
+            
+            <div class="steps-grid">
+                <div class="step">
+                    <div class="step-icon">📍</div>
+                    <h4>Enter Details & Time</h4>
+                    <p>Choose your destination and pickup time – we'll search hundreds of options to secure the best rate for you.</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-icon">🚕</div>
+                    <h4>Select Your Vehicle</h4>
+                    <p>Pick from various car options that fit your requirements. All drivers are licensed and highly rated.</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-icon">💳</div>
+                    <h4>Secure Payment</h4>
+                    <p>Complete payment for your fixed-price journey safely through our website or mobile app.</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-icon">✅</div>
+                    <h4>Travel with Assurance</h4>
+                    <p>Drivers and services are independently reviewed by real customers for your confidence.</p>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 40px;">
+                <p style="margin-bottom: 15px; font-weight: bold;">Accepted Payment Methods:</p>
+                <p>💳 Mastercard | 💳 Visa | 💳 American Express | 💰 PayPal | 📱 Google Pay</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials-section">
+        <div class="container">
+            <h2 class="section-title">Passenger Testimonials</h2>
+            <p class="section-subtitle">⭐⭐⭐⭐⭐ Over 251 Google Reviews</p>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">TS</div>
+                        <div class="testimonial-info">
+                            <h5>Twelve Servants</h5>
+                            <div class="rating">★★★★★</div>
+                        </div>
+                    </div>
+                    <p>Outstanding service – the taxi was punctual, spotless, and efficient. Quick email responses for booking, including multiple pickups and drop-offs with last-minute changes handled smoothly.</p>
+                </div>
+                
+                <div class="testimonial">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">CA</div>
+                        <div class="testimonial-info">
+                            <h5>Claire Adams</h5>
+                            <div class="rating">★★★★★</div>
+                        </div>
+                    </div>
+                    <p>Akim provided excellent service – great communication, fast responses, and arrived right on time at a very early hour for our Gatwick trip. We'll definitely book again.</p>
+                </div>
+                
+                <div class="testimonial">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">LT</div>
+                        <div class="testimonial-info">
+                            <h5>Lizzie Thompson</h5>
+                            <div class="rating">★★★★★</div>
+                        </div>
+                    </div>
+                    <p>Incredible service from Akim. Fast reply to my inquiry and excellent communication throughout. Akim turned one of the most stressful travel moments into a calm experience! Highly recommend and will book again.</p>
+                </div>
+                
+                <div class="testimonial">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">PW</div>
+                        <div class="testimonial-info">
+                            <h5>Pete Way</h5>
+                            <div class="rating">★★★★★</div>
+                        </div>
+                    </div>
+                    <p>Exceptional experience – always on schedule and very courteous. Two efficient airport runs, and they even hand-delivered a bag we forgot the following day. Absolutely recommend!</p>
+                </div>
+                
+                <div class="testimonial">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">SR</div>
+                        <div class="testimonial-info">
+                            <h5>Sam RSP</h5>
+                            <div class="rating">★★★★★</div>
+                        </div>
+                    </div>
+                    <p>It's rare to find a taxi service this good. While others overcharge, ALLO offers very fair pricing. We've used them multiple times, and their punctuality is consistently excellent!</p>
+                </div>
+                
+                <div class="testimonial">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">LR</div>
+                        <div class="testimonial-info">
+                            <h5>Luke Raimbach</h5>
+                            <div class="rating">★★★★★</div>
+                        </div>
+                    </div>
+                    <p>Our driver waited past midnight after our flight delay at Heathrow T5, then safely transported six passengers plus luggage home. Thoughtful touches like water and passenger comfort during the 70-minute journey. Thank you!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq-section">
+        <div class="container">
+            <h2 class="section-title">Common Questions</h2>
+            
+            <div class="faq-item" onclick="this.classList.toggle('active')">
+                <div class="faq-question">
+                    <span>What are the booking options with your Didcot taxi service?</span>
+                    <span>+</span>
+                </div>
+                <div class="faq-answer">
+                    Booking is easy via phone, WhatsApp, or our online reservation form. Instant bookings work for local journeys, while advance reservations are recommended for airports and stations. You'll receive confirmation with all pickup details. Our streamlined process ensures quick service with minimal waiting.
+                </div>
+            </div>
